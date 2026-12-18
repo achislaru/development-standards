@@ -42,6 +42,10 @@ Output:
   criterion is a new question to the project owner.
 - **Small task** (one PR, a fix): the orchestrator writes the table itself and starts at once.
 
+## Adverse scenarios
+
+Use the risk examples in `templates/spec.md`. For each applicable class record the forbidden result and its observable check. Find existing coverage before adding tests. Select the earliest cheap reproduction in a pilot. Changes to the meaning of a criterion require the owner, while test details within that criterion remain with the coordinator.
+
 ## Spec Naming
 
 Use stable, ordered names:

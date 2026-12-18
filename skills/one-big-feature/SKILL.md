@@ -1,16 +1,6 @@
 ---
 name: one-big-feature
 description: Run a production-quality multi-agent development loop for one substantial feature. Use when the user asks for /orchestrate, /plan, /spec, /implement, /review-loop, one big feature, or wants an orchestrator agent to coordinate discovery, planning, sharded implementation, integrated review, validation, fixes, and a final human approval gate.
-triggers:
-  - orchestrate
-  - plan
-  - spec
-  - implement
-  - review-loop
-  - one big feature
-  - big feature
-  - multi-agent feature
-external_calls: []
 ---
 
 # One Big Feature
@@ -56,6 +46,10 @@ progress.md
 final-approval-packet.md
 ```
 
+## Development Standards 2.0
+
+Read [workflow and evidence](commands/standards.md) before planning, implementing or approving. Apply its decision, authority and evidence rules to small changes too. Record the scope of the applicable branch authorization. Preserve every required check.
+
 ## Operating Rules
 
 - Stay the main owner of scope, context, risk, progress, and final human communication.
@@ -65,7 +59,7 @@ final-approval-packet.md
 - Never let two writer agents own the same file without an explicit contract and ordering rule.
 - Treat tests, review, and integration as gates, not decoration.
 - Keep `progress.md` current enough for a new context window to resume.
-- Ask for human approval before merge, production deployment, data deletion, spending money, external communication, or any irreversible action.
+- Check explicit owner authorization for each action. A permitted standing delegation covers only its exact project, branch, conditions and action. Ask the owner before proceeding outside that authority.
 
 ## Slash Phases
 
@@ -141,6 +135,8 @@ a big task has Duty, a technical Lead and an advisor (`commands/orchestrate.md`)
 In Orca projects with a designated project bot, its coordination chat owns Duty.
 Read the handoff rules in `commands/orchestrate.md` before assigning work or forwarding approvals.
 
+For an explicitly assigned process pilot, read [pilot protocol](templates/pilot.md).
+
 ## Done Criteria
 
 - Discovery and research artifacts exist and reflect the actual repo.
@@ -151,7 +147,7 @@ Read the handoff rules in `commands/orchestrate.md` before assigning work or for
 - Required tests pass or skipped tests are explicitly justified.
 - Reviewers return passing ratings, or the human explicitly accepts documented residual risk.
 - Final approval packet summarizes the feature, changed files, tests, review scores, risks, and required human decision.
-- Human approval is obtained before merge/deploy/irreversible action.
+- Required approval or a valid, permitted delegation is recorded for each action.
 
 ## Subagent Prompt Rules
 
@@ -175,6 +171,6 @@ You are reviewing the full integrated PR, not only one shard. Evaluate correctne
 
 ## Human Approval Gate
 
-Before final action, present `final-approval-packet.md` and ask for explicit approval.
+Before final action, complete `final-approval-packet.md`. Check authority and collect any outstanding approvals under `commands/standards.md`.
 
 Never infer approval from silence.

@@ -38,9 +38,22 @@
 
 - <Risk or "None known">
 
+## Release record
+
+| State | SHA, scope or environment | Evidence and outstanding blockers | Decision authority | Owner and time |
+| --- | --- | --- | --- | --- |
+| Implemented | | | | |
+| Verified | | | | |
+| Merge authorized | | | | |
+| Deployable | | | | |
+| Activation authorized | | | | |
+| Confirmed live | | | | |
+
+Attach advisor rounds, final verdict, exception evidence, disabled-path test, rollback check, monitoring owner and the next check. Keep release blockers separate from activation blockers.
+
 ## Human Decision Needed
 
-Approve or reject:
+Record authorization and ask for decisions still needed for:
 
 - merge
 - deploy

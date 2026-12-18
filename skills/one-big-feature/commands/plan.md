@@ -21,6 +21,10 @@ Output:
 5. Save the final plan as `02-master-plan.md` using `templates/master-plan.md`.
 6. Update `progress.md`.
 
+## Delivery checkpoints
+
+Identify external dependencies, their owners, cut-off times and the next decision. Record which scenarios can safely ship independently, how to prove compatibility with a feature disabled and who approves activation. Use `commands/standards.md`.
+
 ## Planner Requirements
 
 The master plan must include:

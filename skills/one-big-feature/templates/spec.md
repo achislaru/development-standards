@@ -58,6 +58,14 @@ These files may be read but not edited:
 
 The developer runs every line itself and puts the output in the handoff; the judge repeats them.
 
+## Risk scenarios
+
+Consider revoked access, previous schema and permissions, duplicate payments, shared writes, partial imports, opt-outs, retries and interacting constraints. Use isolated examples.
+
+| Risk | Initial state and action | Expected result | Forbidden effect | Existing or new check | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| <applicable risk> | | | | | |
+
 ## Handoff Requirements
 
 Writer must create:

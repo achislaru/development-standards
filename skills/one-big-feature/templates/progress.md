@@ -39,6 +39,16 @@
 | --- | --- | --- | --- |
 | <None> | | | |
 
+## Flow and evidence
+
+Accepted at / first PR / verified integration / deployed / enabled / observed:
+
+| Part | Head and base SHA | Reviewer version | Judge round and verdict | CI run and attempt | Wait / run time | CHECK_ERROR and evidence | Root cause and recurrence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| <part> | | | | | | | |
+
+Track blocked and unfinished tasks. Record the number of pushes, cancellation reason and source, queue depth, stack, linked task group and reviewer overlap. On a second confirmed recurrence link the invariant, regression and technical lead decision. Record forecast, promised date and next check separately.
+
 ## Decisions Log
 
 - <date>: <decision>

@@ -10,6 +10,10 @@ Output:
 - `.agent/one-big-feature/<feature-slug>/01-research/*.md`
 - `.agent/one-big-feature/<feature-slug>/progress.md`
 
+## Development Standards 2.0
+
+Read `commands/standards.md`. Capture task acceptance time, owner, risk category and exact integration target before assigning work. Check existing tasks to avoid duplicated effort. A separate CTO council handles system-wide changes and does not replace the project advisor or judge.
+
 ## Procedure
 
 1. Create a stable feature slug from the request.
@@ -91,7 +95,7 @@ Existing approval, review, merge and release permissions still apply.
 
 ## Advisor: how the orchestrator and the advisor argue
 
-The advisor is another model family: `agy --model gemini-4-carbon-high --sandbox -p "<prompt>"`, one
+The advisor is another model family: `agy --model gemini-4-carbon-high --effort high --sandbox -p "<prompt>"`, one
 question — one answer. It is called by **Lead**, in three cases: **any plan, set of options or criteria
 column before it goes to the project owner for approval, whatever the size of the task** ("big" is not a condition;
 added 2026-12-12 after criteria of a small task reached the project owner without the advisor), a rethink, and a

@@ -26,7 +26,7 @@ Output:
 7. Re-run affected tests and integration checks.
 8. Re-review until all review scores pass or the human accepts residual risk.
 9. Write `final-approval-packet.md` using `templates/final-approval-packet.md`.
-10. Ask the human for approval before merge, deploy, or irreversible action.
+10. Check authority for each action under `commands/standards.md`. Ask for outstanding approvals.
 
 ## Reviewer Prompt
 
@@ -179,6 +179,10 @@ With plain `-s workspace-write` the judge reaches neither the internet, nor GitH
   The advisor confirms that the boundary holds. The dead end and the decision go into the project owner's morning
   list. A second rethink, or a change in any of the five, goes to the project owner as options.
 - Count steps and rounds per shard in `progress.md`.
+
+## Escalation and final evidence
+
+On the second confirmed occurrence of one root cause, pause the repeated patch pattern and involve the technical lead. Keep reviewer versions, judge rounds and CI attempts separate. The judge limit is a stop for integration and a rethink, never an automatic PASS. After two consecutive CHECK_ERROR verdicts fix the environment. Record findings, fact checks and authorized exceptions separately. Require a fresh verdict tied to the exact final head, base and coverage. See `commands/standards.md`.
 
 ## Loop Rule
 

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "claude": {
+    "id": "claude-fable-5-2",
+    "effort": "high"
+  },
+  "gemini": {
+    "id": "gemini-4-carbon-high",
+    "effort": "high"
+  },
+  "previous": null
+}

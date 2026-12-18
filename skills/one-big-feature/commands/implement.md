@@ -65,6 +65,10 @@ Return a handoff in 04-implementation/<spec-name>-handoff.md with:
 - cleanup notes
 ```
 
+## Evidence and incident follow-up
+
+Link each test to the criterion and exact version. Record any early test and fixtures used. A production defect requires a reproducer or an explicit coverage gap with a responsible owner. Preserve the complete integration suite. Log queues separately from execution time in `progress.md`.
+
 ## Integration Gate
 
 Do not proceed to `/review-loop` until:
